@@ -1,0 +1,25 @@
+# MediLens Enhancement Checklist
+
+- [x] Define the reusable MediLens concept-prototype workflow and its safety requirements.
+- [x] Initialize, write, and validate the reusable `medilens-health-prototype` skill.
+- [x] Add real camera preview and capture with a fictional-demo fallback.
+- [x] Add real microphone recording with a fictional-demo fallback.
+- [x] Create a print-optimized Doctor Handoff summary layout and wire the export action.
+- [x] Validate interaction flows, TypeScript, production build, and representative screens.
+- [ ] Save a delivery checkpoint and attach the validated skill package.
+- [x] Review pasted_content_3.txt and integrate compatible MediLens requirements.
+- [x] Re-validate the updated prototype and save a delivery checkpoint.
+- [x] Inspect mobile and desktop UI states for visual or interaction bugs.
+- [x] Fix confirmed defects and validate the repaired screens.
+- [x] Check for a project README and create one if missing.
+- [x] Create hackathon-ready MediLens pitch-deck content and presenter notes.
+- [x] Review pasted_content_4.txt and apply its requirements to the appropriate MediLens deliverable.
+- [x] Add iQOO Camera entry and a product-integrated capture menu.
+- [x] Add Health Context, report comparison, and Ask My Records prototype screens.
+- [x] Add QR Doctor Handoff and controlled-sharing states.
+- [x] Reconcile all local-first and medical-information language with responsible-AI safeguards.
+- [x] Verify the expanded iQOO MediLens prototype across mobile and desktop layouts.
+- [x] Study the official iQOO visual language and restyle MediLens accordingly.
+- [x] Remove the vertical dotted signal rail and its markers from the interface.
+- [x] Run final client, server, interaction, and build checks for prototype readiness.
+- [x] Replace the framed phone showcase with a full-screen native mobile app shell.
